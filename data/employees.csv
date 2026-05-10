@@ -1,0 +1,501 @@
+﻿Employee_ID,Full_Name,Department,Job_Title,Hire_Date,Location,Performance_Rating,Experience_Years,Status,Work_Mode,Salary_INR
+EMP001,Andrew Parks,Marketing,Content Strategist,2020-07-13,Hyderabad,70,8,On Leave,Hybrid,587177
+EMP002,Judith Blake,HR,Recruiter,2020-08-15,Mumbai,100,7,Resigned,Hybrid,1535262
+EMP003,Olivia Ware,Operations,Process Analyst,2026-01-10,Pune,94,5,Active,Office,641577
+EMP004,Leah Moore,Finance,Accountant,2019-07-09,Hyderabad,95,8,On Leave,Office,861015
+EMP005,Kelly Murray,Sales,Sales Executive,2021-08-09,Pune,87,15,Active,Remote,379328
+EMP006,Joshua Collins,Operations,Operations Manager,2020-09-05,Hyderabad,64,9,Active,Hybrid,830166
+EMP007,Keith Johnson,Marketing,Content Strategist,2021-08-19,Hyderabad,69,9,Resigned,Office,1777377
+EMP008,Justin Jimenez,IT,Software Engineer,2018-03-02,Hyderabad,61,13,Resigned,Office,537563
+EMP009,Michael Lyons,Operations,Operations Executive,2021-07-23,Hyderabad,87,10,On Leave,Hybrid,1633229
+EMP010,Maria Peters,Operations,Operations Executive,2022-07-07,Pune,98,14,On Leave,Remote,1011383
+EMP011,Roger Martin,IT,Software Engineer,2023-02-09,Bangalore,86,8,Active,Hybrid,1199128
+EMP012,Michael Deleon,Sales,Sales Manager,2022-01-04,Delhi,88,3,Active,Office,1415893
+EMP013,Kenneth Schmidt,Operations,Process Analyst,2019-02-25,Mumbai,75,14,On Leave,Office,825934
+EMP014,Patrick Johnson,IT,Software Engineer,2021-11-26,Mumbai,83,6,Resigned,Hybrid,1537226
+EMP015,Timothy Walker,HR,HR Executive,2018-07-19,Pune,71,2,Active,Remote,569594
+EMP016,Vicki Mitchell,Operations,Operations Manager,2022-10-09,Delhi,97,1,On Leave,Remote,1755964
+EMP017,Kelsey Wallace,Marketing,Marketing Executive,2018-07-20,Bangalore,75,14,On Leave,Remote,386364
+EMP018,Christopher Webb,Marketing,Content Strategist,2021-11-15,Pune,94,8,On Leave,Hybrid,808682
+EMP019,Dr. William Hicks,Operations,Process Analyst,2025-03-03,Pune,67,7,On Leave,Office,593395
+EMP020,Carrie Mclaughlin,Sales,Sales Manager,2019-03-12,Delhi,87,13,Active,Hybrid,1250138
+EMP021,Renee Bailey,Marketing,Marketing Executive,2021-12-22,Bangalore,86,15,On Leave,Office,484029
+EMP022,Joseph Mcdaniel,Sales,Business Development Associate,2021-04-12,Mumbai,69,8,On Leave,Hybrid,1472821
+EMP023,Jill Evans,IT,Data Analyst,2018-08-30,Mumbai,62,1,On Leave,Remote,1506838
+EMP024,Dr. Nicholas Davidson,Finance,Finance Manager,2025-06-10,Hyderabad,90,8,On Leave,Office,1585488
+EMP025,Anna Cantu,IT,System Admin,2022-03-11,Delhi,97,15,Resigned,Remote,1558591
+EMP026,Sarah Daniel,HR,HR Manager,2025-08-21,Mumbai,89,6,On Leave,Office,419408
+EMP027,Holly Pierce,HR,HR Manager,2022-10-18,Delhi,100,1,On Leave,Office,942425
+EMP028,Hannah Martinez,IT,System Admin,2018-06-08,Mumbai,64,15,Resigned,Hybrid,707483
+EMP029,Charles Reid DVM,Marketing,Content Strategist,2019-05-24,Bangalore,81,14,Resigned,Hybrid,1358512
+EMP030,Laura Garcia,Marketing,Marketing Executive,2024-04-07,Bangalore,72,12,Active,Remote,512360
+EMP031,Edward Riley,Sales,Business Development Associate,2019-08-02,Hyderabad,93,9,On Leave,Hybrid,774096
+EMP032,Kimberly Miller,Operations,Operations Manager,2020-01-02,Pune,73,14,Active,Office,1516284
+EMP033,James Wright,Finance,Financial Analyst,2022-01-31,Hyderabad,68,10,On Leave,Hybrid,954157
+EMP034,Brandi May,Finance,Finance Manager,2025-04-08,Pune,96,7,Active,Hybrid,1436786
+EMP035,Mark Hughes,Finance,Finance Manager,2019-04-28,Bangalore,72,6,Active,Office,536285
+EMP036,Crystal Klein,Marketing,Content Strategist,2020-07-31,Chennai,75,1,On Leave,Office,1689905
+EMP037,Regina Harding,IT,System Admin,2020-08-14,Delhi,94,13,On Leave,Hybrid,1492692
+EMP038,Nicholas Duffy,HR,HR Executive,2024-10-28,Hyderabad,70,2,On Leave,Remote,1212130
+EMP039,Dawn Stewart,Sales,Business Development Associate,2019-06-08,Chennai,72,11,On Leave,Hybrid,1151872
+EMP040,Alison Wood,Operations,Process Analyst,2022-03-26,Bangalore,99,10,Resigned,Hybrid,1589497
+EMP041,Antonio Jacobs,Marketing,SEO Analyst,2025-04-10,Mumbai,70,15,Active,Office,456065
+EMP042,Amanda Flores,Sales,Sales Manager,2023-02-24,Chennai,92,2,Resigned,Hybrid,909891
+EMP043,Phillip Morrison,Sales,Sales Executive,2021-08-28,Chennai,71,6,On Leave,Hybrid,1462295
+EMP044,Crystal Hudson,HR,HR Executive,2018-04-22,Delhi,64,4,Resigned,Hybrid,348244
+EMP045,Meagan Vasquez,Marketing,Marketing Executive,2020-04-20,Chennai,79,12,On Leave,Remote,1406915
+EMP046,Lynn Stewart,IT,System Admin,2025-04-01,Delhi,70,11,On Leave,Office,1106206
+EMP047,Tiffany Tran,Sales,Business Development Associate,2022-02-11,Delhi,91,5,Resigned,Remote,964132
+EMP048,Robin Smith,Finance,Financial Analyst,2023-05-10,Delhi,85,3,On Leave,Hybrid,676223
+EMP049,Jennifer Brown,Marketing,Content Strategist,2024-12-06,Hyderabad,61,4,Resigned,Hybrid,597867
+EMP050,Melissa Figueroa,HR,Recruiter,2023-03-31,Pune,63,8,Active,Remote,535208
+EMP051,Lisa Bautista MD,Marketing,SEO Analyst,2025-11-05,Mumbai,96,5,Resigned,Hybrid,816844
+EMP052,Darren Mckenzie,Sales,Sales Executive,2020-12-05,Hyderabad,80,8,On Leave,Office,1026996
+EMP053,Brian Cole,Sales,Sales Executive,2021-10-25,Mumbai,71,7,Resigned,Office,546789
+EMP054,Patricia Chang,HR,HR Executive,2025-04-07,Pune,84,3,On Leave,Hybrid,707040
+EMP055,Erica Sanders,IT,System Admin,2019-05-22,Hyderabad,76,4,Resigned,Hybrid,970967
+EMP056,Amy Lang,Sales,Business Development Associate,2023-05-10,Bangalore,88,13,Resigned,Hybrid,1313471
+EMP057,Eric Stein,Operations,Operations Manager,2020-07-26,Mumbai,63,7,On Leave,Hybrid,769771
+EMP058,Gwendolyn Jenkins,Sales,Sales Manager,2018-08-23,Delhi,77,15,Active,Office,840485
+EMP059,Mrs. Jennifer Vazquez,Sales,Sales Executive,2019-07-28,Mumbai,95,13,Resigned,Office,579679
+EMP060,Joshua Green,IT,Software Engineer,2023-12-29,Delhi,67,6,Active,Hybrid,1147314
+EMP061,Peter Craig,Marketing,SEO Analyst,2022-08-18,Pune,96,7,On Leave,Hybrid,1647846
+EMP062,Erica Good,IT,Data Analyst,2023-10-05,Hyderabad,70,14,Resigned,Hybrid,1631276
+EMP063,Aaron Thompson,IT,System Admin,2018-10-23,Mumbai,75,7,On Leave,Hybrid,1418627
+EMP064,Kelly Zuniga,Finance,Financial Analyst,2021-09-23,Pune,67,6,Resigned,Office,380241
+EMP065,Chase Patton,Sales,Sales Executive,2021-12-01,Bangalore,75,9,Active,Remote,1419634
+EMP066,Melvin Perkins,Marketing,SEO Analyst,2018-12-14,Bangalore,75,15,Resigned,Office,1011804
+EMP067,Kevin Harris,IT,Data Analyst,2022-02-24,Delhi,81,12,On Leave,Office,1679148
+EMP068,Edwin Walsh,IT,Software Engineer,2018-08-15,Delhi,70,3,On Leave,Hybrid,1787256
+EMP069,David Peterson,Sales,Sales Manager,2021-12-28,Pune,63,9,Active,Hybrid,973048
+EMP070,Jonathan James,Operations,Operations Executive,2024-07-21,Pune,91,3,Active,Hybrid,1187184
+EMP071,Jacob Taylor,HR,HR Manager,2023-04-18,Bangalore,74,9,Resigned,Hybrid,1209971
+EMP072,Tyler Page,Finance,Accountant,2021-04-07,Delhi,62,15,Resigned,Remote,1133266
+EMP073,Samantha Green,Marketing,Marketing Executive,2021-10-12,Delhi,72,4,Active,Remote,598664
+EMP074,Cathy Moreno,HR,Recruiter,2019-05-18,Delhi,71,14,On Leave,Remote,1759597
+EMP075,Kevin Mills,HR,HR Manager,2024-11-07,Chennai,94,7,Resigned,Office,1017916
+EMP076,Lindsay Berry,Finance,Accountant,2025-02-13,Delhi,78,7,Resigned,Hybrid,1674241
+EMP077,Lisa Wallace,HR,HR Manager,2023-09-19,Mumbai,82,1,On Leave,Remote,1597524
+EMP078,William Baker,Operations,Process Analyst,2019-11-08,Bangalore,74,11,Resigned,Remote,1066974
+EMP079,Elizabeth Holland,Operations,Operations Manager,2021-09-16,Mumbai,63,3,On Leave,Office,1662022
+EMP080,Sandra Bates,Marketing,SEO Analyst,2019-08-31,Delhi,69,10,Resigned,Hybrid,1465123
+EMP081,Mr. Matthew Chambers Jr.,Sales,Sales Executive,2020-06-03,Mumbai,92,15,Active,Office,1733818
+EMP082,Kelly Wilson,Finance,Accountant,2021-07-10,Pune,61,15,On Leave,Remote,462178
+EMP083,Kerri Simmons,IT,System Admin,2019-09-22,Chennai,99,15,Resigned,Office,459141
+EMP084,Alexander Steele,Marketing,Content Strategist,2020-09-14,Pune,74,11,Active,Hybrid,1062231
+EMP085,Thomas Nelson,IT,System Admin,2021-10-30,Pune,96,9,On Leave,Remote,1794224
+EMP086,Katherine Mullins,HR,Recruiter,2019-05-14,Mumbai,90,4,On Leave,Remote,454864
+EMP087,Christine Walton,Operations,Operations Executive,2018-05-04,Hyderabad,62,3,Active,Office,1381973
+EMP088,Chad Snyder,Marketing,SEO Analyst,2022-01-01,Hyderabad,84,2,On Leave,Office,1428128
+EMP089,Sarah Thomas,Marketing,SEO Analyst,2025-06-21,Chennai,72,6,Resigned,Office,338109
+EMP090,Larry Durham,HR,HR Manager,2023-11-18,Delhi,69,10,Resigned,Office,1475655
+EMP091,Kelsey Rojas,Finance,Accountant,2023-04-02,Chennai,94,1,Active,Office,1198330
+EMP092,Paul Dawson,IT,System Admin,2020-06-16,Bangalore,92,3,Active,Remote,1532504
+EMP093,Tyler Martin,Sales,Sales Executive,2023-12-17,Hyderabad,86,13,On Leave,Hybrid,1304605
+EMP094,Jonathan Williams,Operations,Operations Executive,2018-10-02,Delhi,68,2,On Leave,Remote,910654
+EMP095,William Peterson,Marketing,Content Strategist,2019-02-11,Chennai,62,6,On Leave,Hybrid,1657855
+EMP096,Tammy Christensen,Finance,Accountant,2019-02-14,Mumbai,74,8,Resigned,Office,838111
+EMP097,Troy Klein,IT,Software Engineer,2020-01-05,Mumbai,83,12,Active,Remote,1726223
+EMP098,Steven Mcconnell,Sales,Sales Manager,2021-05-14,Hyderabad,60,8,Active,Hybrid,880777
+EMP099,Philip Sims,IT,Data Analyst,2025-08-04,Chennai,89,14,Resigned,Office,1756644
+EMP100,Nicholas Delacruz,Marketing,Marketing Executive,2020-08-29,Pune,97,5,Active,Office,308295
+EMP101,Glenda Thompson,Marketing,Content Strategist,2021-07-20,Chennai,77,6,Resigned,Hybrid,975140
+EMP102,Susan Boyer,HR,HR Executive,2022-03-05,Hyderabad,61,15,On Leave,Hybrid,1390845
+EMP103,Russell Williams,Finance,Finance Manager,2024-04-29,Mumbai,61,14,Active,Office,302773
+EMP104,Michael Gutierrez,HR,HR Executive,2022-06-24,Mumbai,71,12,Resigned,Remote,1082980
+EMP105,Sabrina Macias,IT,System Admin,2018-11-20,Hyderabad,82,6,Active,Hybrid,443873
+EMP106,Gregory Brown,Operations,Operations Executive,2020-02-20,Delhi,88,4,On Leave,Remote,305699
+EMP107,Daniel Miller,Marketing,Marketing Executive,2024-11-25,Delhi,65,4,On Leave,Remote,344299
+EMP108,Patrick Butler,HR,HR Executive,2021-04-30,Bangalore,73,13,Resigned,Hybrid,554358
+EMP109,Glenn Clarke,Operations,Operations Manager,2018-04-28,Pune,74,15,Active,Hybrid,1683525
+EMP110,Kimberly Bernard,Marketing,Marketing Executive,2020-08-28,Pune,78,10,Resigned,Hybrid,678753
+EMP111,Marcus Sandoval,Sales,Sales Executive,2018-07-23,Mumbai,65,1,Active,Remote,1639111
+EMP112,Lisa Gomez,Finance,Finance Manager,2025-12-29,Chennai,96,15,Resigned,Office,1489426
+EMP113,Karen Hubbard,IT,Software Engineer,2021-04-24,Mumbai,99,14,On Leave,Office,862284
+EMP114,John Lopez,HR,Recruiter,2022-08-08,Delhi,81,2,Resigned,Hybrid,1336308
+EMP115,Robert Williams,Marketing,Content Strategist,2025-12-18,Chennai,100,7,On Leave,Remote,959736
+EMP116,Eric Taylor,Finance,Accountant,2018-07-31,Mumbai,65,3,On Leave,Remote,342948
+EMP117,Matthew Whitney,Marketing,SEO Analyst,2022-02-03,Chennai,81,8,Resigned,Remote,1419902
+EMP118,Bryan Vaughn,Marketing,Marketing Executive,2024-05-15,Pune,77,11,Resigned,Office,709360
+EMP119,Joseph Smith,Operations,Process Analyst,2024-08-26,Chennai,91,4,Resigned,Hybrid,838106
+EMP120,Jason Ritter,Operations,Process Analyst,2020-04-01,Pune,85,7,Active,Office,924738
+EMP121,Erica Williams,IT,System Admin,2024-07-09,Pune,79,14,On Leave,Hybrid,600730
+EMP122,Sarah King,IT,System Admin,2021-03-10,Hyderabad,74,1,Active,Office,1727565
+EMP123,Dylan Mccoy,Operations,Operations Manager,2022-12-02,Mumbai,62,3,Active,Hybrid,1200971
+EMP124,Maurice Santiago,Operations,Process Analyst,2018-10-22,Pune,81,11,On Leave,Remote,686249
+EMP125,Zachary Carroll,Operations,Operations Manager,2024-10-10,Chennai,93,12,Active,Hybrid,630615
+EMP126,Zachary Davis,HR,Recruiter,2025-05-08,Pune,95,15,On Leave,Hybrid,1557232
+EMP127,George Mack,HR,Recruiter,2023-05-26,Mumbai,94,10,On Leave,Hybrid,1334661
+EMP128,Timothy Johnson,IT,System Admin,2021-10-03,Hyderabad,70,7,On Leave,Remote,846913
+EMP129,Shannon Mullins,Finance,Finance Manager,2021-10-19,Delhi,87,7,On Leave,Remote,973914
+EMP130,William Vaughn,IT,Software Engineer,2024-06-04,Pune,94,15,Resigned,Hybrid,1163806
+EMP131,Sarah Williams,Sales,Sales Manager,2021-04-26,Pune,71,4,On Leave,Remote,410050
+EMP132,Elizabeth Peterson,Finance,Financial Analyst,2023-09-12,Mumbai,64,2,Active,Office,643875
+EMP133,Melissa Flores,Operations,Operations Executive,2024-11-26,Hyderabad,67,8,Resigned,Hybrid,549987
+EMP134,Tiffany Robinson,Marketing,Marketing Executive,2021-08-26,Pune,85,9,On Leave,Hybrid,1575662
+EMP135,Kristina Nelson MD,Finance,Financial Analyst,2023-02-05,Mumbai,96,1,On Leave,Hybrid,513317
+EMP136,Dana Ortega,Marketing,SEO Analyst,2023-04-23,Bangalore,96,12,On Leave,Remote,1541783
+EMP137,Jason Mendoza,Operations,Operations Manager,2020-04-18,Chennai,63,3,Resigned,Office,1436588
+EMP138,Mr. Jon Shelton,Finance,Finance Manager,2018-05-13,Chennai,88,2,Resigned,Hybrid,895022
+EMP139,Dana Burke,HR,HR Executive,2025-01-06,Delhi,93,3,Resigned,Remote,1057206
+EMP140,Donald Richardson,Sales,Business Development Associate,2020-03-03,Delhi,66,15,Active,Hybrid,546325
+EMP141,Anne Ford,IT,System Admin,2022-12-27,Delhi,66,3,On Leave,Hybrid,1618365
+EMP142,Peggy Juarez,Sales,Sales Manager,2025-04-25,Hyderabad,97,10,Active,Office,1603221
+EMP143,Grant Baker,Marketing,Content Strategist,2020-11-24,Bangalore,98,4,On Leave,Office,1368811
+EMP144,Miss Michelle Chambers,Sales,Business Development Associate,2024-03-05,Bangalore,98,3,Active,Office,1537902
+EMP145,Paul Mejia,IT,Data Analyst,2024-10-09,Chennai,82,14,Active,Office,623855
+EMP146,Justin Arroyo,IT,Data Analyst,2021-08-13,Pune,70,14,Resigned,Hybrid,966796
+EMP147,Levi Dixon,Finance,Accountant,2023-09-23,Chennai,67,8,On Leave,Remote,687599
+EMP148,Joseph Blankenship,IT,System Admin,2021-09-03,Chennai,66,4,Resigned,Remote,1742272
+EMP149,Jessica Black,Operations,Operations Manager,2024-12-06,Chennai,85,11,On Leave,Hybrid,1749278
+EMP150,Jessica Washington,HR,HR Executive,2025-06-24,Hyderabad,91,8,Active,Remote,1120928
+EMP151,Amanda Ingram,Finance,Accountant,2024-11-29,Delhi,89,13,Active,Office,1016098
+EMP152,Dana Lara,Marketing,Marketing Executive,2020-09-01,Mumbai,73,13,Active,Office,1598575
+EMP153,Christopher Robinson,Operations,Operations Manager,2018-08-20,Mumbai,63,8,On Leave,Hybrid,303433
+EMP154,Jeremy Greene,Marketing,Content Strategist,2018-05-04,Bangalore,95,6,Active,Office,622053
+EMP155,Dr. Eric Costa,Sales,Sales Manager,2025-09-17,Mumbai,86,11,Active,Remote,1085623
+EMP156,Brendan Walker,IT,Software Engineer,2021-01-17,Pune,69,13,On Leave,Office,1250458
+EMP157,Kimberly Henderson,Marketing,Content Strategist,2025-04-09,Chennai,91,12,On Leave,Hybrid,509022
+EMP158,Larry Kramer,HR,HR Executive,2023-11-22,Mumbai,65,5,On Leave,Hybrid,1200860
+EMP159,Jennifer Mendoza,Marketing,Marketing Executive,2020-02-07,Pune,71,15,Resigned,Office,421493
+EMP160,Kevin Green,Operations,Operations Manager,2025-10-06,Pune,68,9,On Leave,Hybrid,1591931
+EMP161,Sheila Franklin,Operations,Operations Manager,2019-12-03,Mumbai,94,14,Resigned,Office,551562
+EMP162,Christopher Thomas,IT,System Admin,2021-06-15,Delhi,100,11,On Leave,Hybrid,1761123
+EMP163,Sheena Christensen,Operations,Operations Executive,2024-06-24,Pune,78,5,Active,Hybrid,1107237
+EMP164,Michael Wood,HR,HR Executive,2025-02-20,Mumbai,68,4,Active,Office,1009084
+EMP165,Calvin Beard,Marketing,Marketing Executive,2022-09-20,Bangalore,97,13,On Leave,Remote,1006780
+EMP166,Tony Donovan,Sales,Sales Executive,2025-03-09,Pune,88,6,Resigned,Remote,1129184
+EMP167,Heather Hayes,Operations,Operations Manager,2022-12-07,Pune,78,4,Active,Office,1654830
+EMP168,Patrick Hall,Sales,Sales Manager,2026-01-18,Bangalore,96,9,On Leave,Office,1037942
+EMP169,Rebecca Johnson,IT,Software Engineer,2024-03-13,Pune,80,13,Active,Hybrid,613726
+EMP170,Sharon Thornton,Finance,Accountant,2022-08-27,Hyderabad,91,1,On Leave,Hybrid,1000067
+EMP171,Gene Smith,IT,Software Engineer,2019-05-10,Mumbai,85,15,Resigned,Remote,500255
+EMP172,Roger Davis,Sales,Sales Executive,2025-09-10,Delhi,68,5,On Leave,Hybrid,1371997
+EMP173,Nicholas Rhodes,Finance,Financial Analyst,2023-10-09,Hyderabad,99,13,Resigned,Remote,1251606
+EMP174,Johnny Horn,IT,System Admin,2021-04-04,Pune,70,7,Resigned,Office,806443
+EMP175,Dr. Crystal Smith,Operations,Process Analyst,2018-07-13,Bangalore,61,7,Resigned,Office,735898
+EMP176,Samantha Smith,Operations,Operations Manager,2020-12-10,Mumbai,68,3,Resigned,Hybrid,728497
+EMP177,Jason Arellano,Marketing,SEO Analyst,2020-03-07,Mumbai,93,2,On Leave,Office,1398770
+EMP178,Maria Vega,Marketing,Marketing Executive,2023-12-31,Mumbai,68,15,On Leave,Remote,376124
+EMP179,Christopher Anderson,Sales,Sales Executive,2022-07-19,Delhi,76,1,Active,Hybrid,1798181
+EMP180,Jennifer Wilson,Finance,Finance Manager,2025-04-08,Hyderabad,65,11,On Leave,Office,1481011
+EMP181,Allen Haas,Operations,Process Analyst,2025-06-27,Mumbai,64,2,Active,Hybrid,1688124
+EMP182,Andre Nguyen,Marketing,SEO Analyst,2018-06-06,Pune,78,8,On Leave,Remote,1440734
+EMP183,Jill Ruiz MD,Operations,Operations Manager,2021-09-06,Hyderabad,76,6,On Leave,Office,1170427
+EMP184,Bruce Miller,Operations,Process Analyst,2018-07-18,Bangalore,85,5,Active,Hybrid,1076420
+EMP185,Michelle Johnson,Operations,Operations Executive,2021-12-01,Bangalore,94,11,Resigned,Remote,1695674
+EMP186,Cheryl Burns,Operations,Operations Executive,2023-01-08,Chennai,88,3,Resigned,Office,924350
+EMP187,Lisa Peters,IT,System Admin,2022-12-19,Hyderabad,96,15,Resigned,Hybrid,406238
+EMP188,Daniel Hall,Marketing,Content Strategist,2018-11-10,Bangalore,83,3,Active,Remote,814036
+EMP189,Trevor Pena,HR,Recruiter,2020-07-08,Bangalore,76,9,On Leave,Remote,1214217
+EMP190,Christopher Hamilton,Marketing,Marketing Executive,2021-09-15,Chennai,87,15,Active,Remote,667260
+EMP191,Don Ryan,HR,Recruiter,2021-01-09,Hyderabad,62,15,Active,Hybrid,1782388
+EMP192,Diana Burke,IT,Data Analyst,2021-03-09,Chennai,80,13,Active,Office,1734318
+EMP193,Jason Harrison,Sales,Sales Manager,2021-08-11,Mumbai,95,8,Active,Office,1716825
+EMP194,Valerie Deleon,HR,Recruiter,2021-03-19,Delhi,82,12,Active,Remote,718261
+EMP195,William Doyle,Marketing,Content Strategist,2022-04-25,Mumbai,74,1,On Leave,Remote,1735405
+EMP196,Todd Petty,HR,Recruiter,2021-01-01,Mumbai,82,10,Resigned,Office,1142146
+EMP197,Candice Leonard,HR,HR Manager,2018-03-18,Chennai,98,10,Resigned,Hybrid,1216746
+EMP198,Brendan Brown,HR,HR Manager,2022-12-21,Hyderabad,75,15,On Leave,Remote,1116267
+EMP199,Adam James,Marketing,Marketing Executive,2022-02-06,Delhi,91,14,Active,Hybrid,672811
+EMP200,Scott Long,HR,Recruiter,2022-05-04,Mumbai,95,15,On Leave,Remote,364074
+EMP201,Julie Joseph,Operations,Operations Executive,2019-02-19,Chennai,78,4,Active,Hybrid,758223
+EMP202,Frank Spence,Operations,Process Analyst,2022-08-01,Delhi,84,15,On Leave,Hybrid,1413629
+EMP203,Alyssa Burns,IT,System Admin,2020-09-20,Chennai,81,14,Resigned,Office,1196691
+EMP204,Thomas Hampton,HR,HR Manager,2023-11-04,Delhi,68,2,Resigned,Hybrid,1188168
+EMP205,Toni Anderson,Sales,Business Development Associate,2020-06-09,Pune,83,12,Active,Office,1772879
+EMP206,Timothy Pham,IT,System Admin,2018-08-07,Hyderabad,86,6,Active,Hybrid,707375
+EMP207,Scott Newton,Sales,Sales Manager,2025-03-10,Pune,83,15,On Leave,Hybrid,599549
+EMP208,Lori Nelson,Operations,Operations Executive,2024-12-03,Pune,91,7,On Leave,Remote,633650
+EMP209,Rachel Cruz,IT,System Admin,2024-12-05,Pune,61,7,On Leave,Remote,1657263
+EMP210,Amy Navarro,HR,Recruiter,2025-04-12,Pune,76,15,On Leave,Office,719390
+EMP211,Angela Graham,IT,Software Engineer,2022-08-18,Hyderabad,79,12,On Leave,Remote,1312489
+EMP212,Veronica Espinoza DVM,IT,Data Analyst,2023-04-13,Hyderabad,95,11,On Leave,Hybrid,1215184
+EMP213,Marissa Bennett,IT,Data Analyst,2025-08-07,Delhi,64,1,Active,Office,752018
+EMP214,Courtney Wilcox,HR,Recruiter,2021-01-01,Bangalore,81,14,Resigned,Hybrid,1409038
+EMP215,Katherine Hurley,Marketing,Marketing Executive,2024-11-12,Chennai,64,15,Active,Remote,1658196
+EMP216,Katrina Sawyer,Marketing,Marketing Executive,2023-04-01,Bangalore,100,11,Active,Hybrid,764394
+EMP217,Derek Richmond,Finance,Financial Analyst,2019-09-16,Hyderabad,86,9,Resigned,Office,1328070
+EMP218,Eugene Wells,Marketing,Content Strategist,2023-07-09,Mumbai,81,2,Resigned,Hybrid,400834
+EMP219,Jeremy Hensley,Sales,Sales Manager,2024-11-20,Mumbai,85,8,Resigned,Office,1041584
+EMP220,Anthony Mcmahon,Marketing,Content Strategist,2024-04-14,Bangalore,71,11,On Leave,Remote,1206737
+EMP221,Alicia Turner,HR,Recruiter,2025-10-31,Hyderabad,76,8,On Leave,Remote,1402203
+EMP222,Erica Robinson PhD,Operations,Operations Executive,2021-12-26,Mumbai,95,3,On Leave,Office,1416049
+EMP223,Tracy Hernandez,IT,Data Analyst,2023-12-10,Bangalore,85,1,Active,Office,523827
+EMP224,Luke Robertson,Operations,Operations Executive,2025-05-23,Hyderabad,62,6,On Leave,Hybrid,1169157
+EMP225,Miranda Perkins,Marketing,Marketing Executive,2023-02-07,Pune,83,5,On Leave,Office,573627
+EMP226,Jason Padilla,IT,Software Engineer,2018-10-25,Delhi,90,8,Resigned,Remote,1598037
+EMP227,Heather Sanchez,HR,Recruiter,2025-07-18,Chennai,84,1,On Leave,Office,387844
+EMP228,Joseph Williams,Finance,Financial Analyst,2018-11-01,Chennai,69,15,On Leave,Hybrid,333451
+EMP229,Chelsea Patel,Sales,Sales Manager,2020-11-27,Hyderabad,65,12,On Leave,Remote,1512729
+EMP230,Leonard Morton,Finance,Financial Analyst,2019-03-27,Mumbai,82,15,Resigned,Office,1370342
+EMP231,Bryan Bennett,Sales,Sales Manager,2023-06-27,Chennai,70,11,Active,Remote,1050693
+EMP232,Heather Garcia,HR,Recruiter,2018-04-02,Chennai,68,9,On Leave,Office,1624987
+EMP233,John Sanchez,Sales,Business Development Associate,2025-05-29,Hyderabad,68,6,Resigned,Remote,1031586
+EMP234,Monica Russell,Operations,Process Analyst,2020-07-04,Pune,70,3,Active,Hybrid,514777
+EMP235,Todd Potts,Finance,Finance Manager,2024-02-03,Chennai,91,12,Resigned,Hybrid,1322048
+EMP236,Matthew Woods,Operations,Operations Manager,2020-01-20,Pune,88,6,Resigned,Remote,701522
+EMP237,Donald Paul,Marketing,Content Strategist,2024-08-26,Chennai,87,7,On Leave,Office,1231616
+EMP238,Dillon Garcia,Marketing,SEO Analyst,2025-07-03,Bangalore,93,8,Active,Office,1776473
+EMP239,Jennifer Campbell,IT,Software Engineer,2018-11-04,Pune,90,1,Active,Hybrid,530078
+EMP240,Kimberly Black,Finance,Financial Analyst,2022-05-11,Hyderabad,86,11,Active,Remote,477107
+EMP241,Gina Thompson,Marketing,Marketing Executive,2018-03-25,Delhi,69,13,On Leave,Office,388610
+EMP242,Julia Warner,IT,System Admin,2025-11-17,Pune,76,8,On Leave,Office,470357
+EMP243,Samantha Solis,Sales,Business Development Associate,2018-05-12,Delhi,88,5,Resigned,Hybrid,1479370
+EMP244,John Hobbs,IT,Data Analyst,2018-07-31,Mumbai,81,1,Active,Office,726780
+EMP245,Heather Fox,IT,Data Analyst,2021-07-02,Hyderabad,87,14,On Leave,Hybrid,1515249
+EMP246,Wesley Ward,Sales,Sales Executive,2020-09-10,Mumbai,71,1,Active,Hybrid,1476230
+EMP247,Raymond Blake,IT,Data Analyst,2025-01-11,Chennai,70,15,Active,Remote,374442
+EMP248,Christina Ramos,Marketing,Marketing Executive,2018-10-13,Bangalore,82,6,Resigned,Office,1340205
+EMP249,James Lucas,Sales,Sales Manager,2022-10-27,Bangalore,69,4,Resigned,Hybrid,1005667
+EMP250,James Miller,Marketing,SEO Analyst,2022-05-03,Bangalore,64,9,On Leave,Hybrid,778814
+EMP251,Kathy Guerra,Marketing,Content Strategist,2023-07-09,Mumbai,61,8,Resigned,Hybrid,515285
+EMP252,John Smith,HR,HR Executive,2020-05-03,Chennai,70,6,Resigned,Remote,874481
+EMP253,Bobby Hicks,Operations,Operations Executive,2023-03-27,Hyderabad,78,6,Resigned,Remote,1177894
+EMP254,Gregory Vaughan,Marketing,Content Strategist,2022-12-26,Delhi,80,5,Resigned,Hybrid,1239130
+EMP255,Michael Johnson,Marketing,Content Strategist,2022-01-04,Pune,85,15,Resigned,Remote,1092555
+EMP256,Rebecca Diaz,HR,HR Manager,2019-01-07,Hyderabad,75,15,Active,Office,1273026
+EMP257,Samuel Thornton,IT,Software Engineer,2021-10-29,Hyderabad,92,2,Resigned,Remote,579401
+EMP258,Carlos Wright,Sales,Sales Manager,2025-02-16,Chennai,92,7,On Leave,Office,753914
+EMP259,Erin Thomas,Marketing,SEO Analyst,2023-08-26,Hyderabad,72,13,Active,Office,875473
+EMP260,Brady Sanchez,Operations,Operations Executive,2024-03-07,Delhi,93,5,On Leave,Hybrid,988464
+EMP261,Michael Carr,Finance,Financial Analyst,2021-01-11,Pune,64,15,On Leave,Remote,902804
+EMP262,Cameron Robinson,Finance,Financial Analyst,2025-03-04,Mumbai,83,1,Active,Hybrid,561425
+EMP263,Ashley Dixon,Marketing,SEO Analyst,2021-02-02,Chennai,73,7,Active,Office,1645667
+EMP264,Melanie Davis,IT,System Admin,2024-08-17,Chennai,100,5,Active,Office,1051322
+EMP265,Zachary Nguyen,HR,Recruiter,2022-01-08,Pune,68,10,Resigned,Hybrid,1158399
+EMP266,Debra Johnson,Operations,Operations Manager,2020-06-02,Bangalore,80,4,Active,Hybrid,927052
+EMP267,Mrs. Rebecca Alvarez DDS,HR,Recruiter,2019-12-15,Bangalore,65,12,On Leave,Remote,729454
+EMP268,Mr. Evan Smith,HR,HR Manager,2019-03-14,Chennai,95,5,Active,Hybrid,892461
+EMP269,Kristen Ryan,IT,System Admin,2018-03-06,Chennai,99,10,Active,Office,1168014
+EMP270,Sara Dixon,Operations,Operations Manager,2022-11-14,Hyderabad,65,15,On Leave,Office,1370813
+EMP271,Allison Long,Marketing,Content Strategist,2018-07-18,Mumbai,85,12,Active,Remote,1624799
+EMP272,Daniel Carter,Marketing,SEO Analyst,2019-08-13,Chennai,68,14,Active,Office,445334
+EMP273,Nathan Crosby,IT,Software Engineer,2025-07-27,Pune,97,13,Resigned,Hybrid,756138
+EMP274,Gabriel Peters,IT,System Admin,2020-12-07,Pune,78,5,On Leave,Office,1198959
+EMP275,Shawn Powell,Marketing,Content Strategist,2019-12-02,Bangalore,92,3,On Leave,Office,1402305
+EMP276,Derek Smith,Operations,Operations Manager,2022-11-27,Pune,69,8,On Leave,Hybrid,769632
+EMP277,Benjamin Bailey,Operations,Operations Executive,2019-05-10,Delhi,85,3,On Leave,Remote,1258062
+EMP278,Maxwell Sanchez,Marketing,SEO Analyst,2024-06-18,Mumbai,89,9,Resigned,Office,475201
+EMP279,Christina Coleman,IT,Data Analyst,2021-09-24,Delhi,92,13,Resigned,Hybrid,1628455
+EMP280,John Ross,HR,HR Manager,2025-03-13,Delhi,68,4,On Leave,Office,665503
+EMP281,Aaron Mora,Sales,Sales Manager,2022-05-29,Pune,97,4,Active,Hybrid,890023
+EMP282,Leslie Pierce,Operations,Operations Executive,2024-12-01,Chennai,79,1,Active,Remote,304278
+EMP283,Christopher Newton,Finance,Financial Analyst,2018-08-03,Pune,100,13,Resigned,Office,812332
+EMP284,Melissa Johnston,IT,System Admin,2020-10-11,Chennai,69,1,Resigned,Office,1695733
+EMP285,Karen Martin,IT,System Admin,2025-05-10,Hyderabad,94,15,Resigned,Hybrid,1783013
+EMP286,Derek Allison,HR,Recruiter,2024-04-15,Pune,98,12,Active,Remote,1252820
+EMP287,Dale Hancock,Operations,Operations Manager,2018-12-28,Chennai,85,11,On Leave,Hybrid,700797
+EMP288,Lindsey Davis,HR,Recruiter,2022-04-02,Delhi,82,13,Resigned,Remote,1742961
+EMP289,Jeremy Gonzalez,Sales,Sales Manager,2019-01-24,Bangalore,86,11,On Leave,Remote,808943
+EMP290,Michael Gomez,Finance,Finance Manager,2024-01-07,Mumbai,81,2,On Leave,Remote,1250936
+EMP291,Jennifer Smith,Marketing,Marketing Executive,2020-10-25,Chennai,78,7,Resigned,Remote,1236546
+EMP292,Nancy West,IT,System Admin,2020-01-16,Pune,69,9,On Leave,Remote,1501728
+EMP293,Allison Simpson,IT,System Admin,2023-02-11,Mumbai,72,6,Resigned,Hybrid,798642
+EMP294,Jacqueline Avila,IT,System Admin,2020-08-18,Bangalore,64,15,Resigned,Office,746000
+EMP295,Kayla Ho,Sales,Sales Executive,2021-09-04,Mumbai,90,4,Resigned,Hybrid,1291653
+EMP296,Jacob Howe,IT,System Admin,2020-12-01,Mumbai,81,9,Active,Office,915083
+EMP297,Ralph Kelly,Operations,Operations Executive,2022-09-04,Bangalore,71,3,Resigned,Remote,575151
+EMP298,Keith Acevedo,Operations,Operations Executive,2024-04-08,Mumbai,98,8,On Leave,Office,1753751
+EMP299,Krystal Henry,Operations,Process Analyst,2025-10-31,Pune,71,6,Resigned,Office,1734308
+EMP300,Richard Jackson,Marketing,Content Strategist,2024-09-07,Pune,63,9,Active,Office,925498
+EMP301,Carlos Mcclain,Sales,Sales Executive,2023-10-02,Chennai,67,7,Active,Office,1647071
+EMP302,Anna Cook,Finance,Finance Manager,2018-08-30,Delhi,98,10,On Leave,Hybrid,1218658
+EMP303,Krista Bond,IT,System Admin,2018-12-15,Chennai,71,1,Resigned,Remote,907774
+EMP304,Stacy Stone,Sales,Business Development Associate,2020-04-21,Hyderabad,77,3,Resigned,Remote,1085938
+EMP305,Patrick Nichols,Finance,Financial Analyst,2025-08-12,Mumbai,80,14,Active,Office,1037586
+EMP306,Ashley Wolf,Operations,Operations Executive,2022-07-10,Chennai,91,13,Resigned,Office,1279690
+EMP307,Rachael Miles,HR,HR Manager,2024-09-27,Chennai,81,6,On Leave,Office,715930
+EMP308,Blake Martinez,Marketing,SEO Analyst,2018-03-29,Pune,65,11,On Leave,Office,825791
+EMP309,Michael Phillips,HR,HR Executive,2018-04-03,Chennai,97,12,Resigned,Remote,1499350
+EMP310,Jenny Jacobs,Sales,Business Development Associate,2023-05-25,Chennai,73,7,On Leave,Office,1382164
+EMP311,Christian Horton,Sales,Sales Manager,2025-03-09,Hyderabad,75,15,On Leave,Remote,732873
+EMP312,Robert Vega,Marketing,Marketing Executive,2019-11-09,Mumbai,92,12,On Leave,Hybrid,633661
+EMP313,George Lopez,Operations,Process Analyst,2022-09-08,Bangalore,77,11,Active,Hybrid,532243
+EMP314,Ryan Gonzalez,Finance,Financial Analyst,2018-12-24,Chennai,79,5,Active,Hybrid,371095
+EMP315,Laura Hunt,Sales,Business Development Associate,2024-10-25,Bangalore,95,1,Resigned,Office,1341666
+EMP316,Erica Suarez,Finance,Financial Analyst,2021-06-26,Hyderabad,68,7,On Leave,Remote,1149184
+EMP317,Raymond Shah,Finance,Finance Manager,2024-06-13,Bangalore,99,13,Active,Hybrid,1268780
+EMP318,Ryan Bryant,Finance,Financial Analyst,2023-01-04,Bangalore,65,6,Active,Office,1156877
+EMP319,John Lopez,HR,HR Executive,2026-01-02,Hyderabad,94,6,Active,Remote,811635
+EMP320,Patricia Cruz,HR,Recruiter,2021-09-04,Chennai,74,12,Active,Remote,1577649
+EMP321,Ronald Taylor,Marketing,SEO Analyst,2018-03-05,Pune,95,12,On Leave,Hybrid,1088586
+EMP322,Thomas Wallace,Marketing,Marketing Executive,2023-02-15,Pune,62,12,On Leave,Hybrid,1618843
+EMP323,Susan Taylor,Finance,Financial Analyst,2020-11-15,Hyderabad,78,5,Active,Hybrid,1081462
+EMP324,Jonathan Gibson,IT,Software Engineer,2019-05-02,Delhi,97,5,Resigned,Office,1024550
+EMP325,Terry Brown,Sales,Business Development Associate,2023-07-14,Chennai,69,11,Resigned,Office,993869
+EMP326,Max Lawson,Sales,Business Development Associate,2023-09-04,Mumbai,97,7,On Leave,Hybrid,1632917
+EMP327,Ryan Byrd,Operations,Operations Manager,2021-08-07,Bangalore,91,12,On Leave,Office,543064
+EMP328,Julie Nguyen,IT,System Admin,2022-11-29,Hyderabad,87,15,Active,Remote,815876
+EMP329,Grant Pitts,HR,HR Executive,2022-05-09,Pune,69,10,Resigned,Office,822034
+EMP330,Elizabeth Alvarez,Finance,Accountant,2023-06-22,Hyderabad,66,13,Active,Remote,842922
+EMP331,Leah Fitzgerald,HR,HR Manager,2021-10-20,Pune,76,3,Resigned,Hybrid,681677
+EMP332,Christopher Sanchez,Marketing,Content Strategist,2023-07-21,Hyderabad,72,10,On Leave,Remote,1240007
+EMP333,Carrie Irwin,HR,HR Manager,2024-07-22,Pune,94,8,Resigned,Office,1242115
+EMP334,Claire Gonzales,IT,System Admin,2022-03-15,Bangalore,87,4,On Leave,Office,1020866
+EMP335,Michelle Davis,HR,HR Executive,2024-09-13,Chennai,91,2,Active,Hybrid,1657693
+EMP336,Bonnie Dixon,Marketing,SEO Analyst,2024-12-29,Delhi,96,5,Resigned,Remote,1678925
+EMP337,Alejandro Murray,IT,Software Engineer,2020-05-05,Mumbai,65,14,Resigned,Hybrid,1784068
+EMP338,Christopher Miller,Sales,Sales Executive,2025-10-04,Hyderabad,94,4,On Leave,Office,1339025
+EMP339,Jessica Garcia,IT,System Admin,2018-05-14,Pune,93,13,On Leave,Remote,668922
+EMP340,Melody Colon,IT,Software Engineer,2018-04-05,Chennai,99,12,Active,Remote,638388
+EMP341,Philip Henson,HR,HR Manager,2020-09-26,Chennai,72,8,On Leave,Hybrid,632140
+EMP342,Connie Harvey,Finance,Financial Analyst,2020-09-09,Hyderabad,61,11,Active,Remote,374775
+EMP343,Vincent Gray,HR,HR Executive,2025-03-31,Bangalore,93,13,Resigned,Remote,1308644
+EMP344,Dr. Kathryn Mendoza,Operations,Operations Executive,2025-05-12,Delhi,60,11,Active,Office,1457827
+EMP345,Nicholas Christian,HR,HR Executive,2023-02-03,Mumbai,75,14,On Leave,Office,1260769
+EMP346,Jamie Miller,Operations,Operations Manager,2021-01-06,Chennai,69,15,On Leave,Office,1162810
+EMP347,Brandi Smith,Finance,Finance Manager,2018-09-18,Bangalore,91,2,On Leave,Office,306643
+EMP348,Nicole Campbell,Marketing,Content Strategist,2019-08-27,Delhi,80,9,Resigned,Office,787549
+EMP349,Antonio Tate,HR,HR Executive,2019-12-20,Pune,69,7,Resigned,Office,1793225
+EMP350,Manuel Alvarez,Finance,Financial Analyst,2023-05-07,Mumbai,85,14,Resigned,Hybrid,1530701
+EMP351,Robert Weaver,IT,Software Engineer,2022-04-18,Chennai,60,3,On Leave,Remote,518095
+EMP352,Ashley Woodard,Finance,Accountant,2024-05-25,Pune,92,10,Active,Hybrid,1183082
+EMP353,Cristina Griffith,IT,Data Analyst,2019-11-19,Hyderabad,64,14,Resigned,Remote,683100
+EMP354,Jordan Smith,HR,Recruiter,2022-05-04,Chennai,83,6,Active,Hybrid,1273689
+EMP355,Adam Cisneros,IT,Software Engineer,2024-01-16,Chennai,70,10,Resigned,Office,1637155
+EMP356,Andrea Rice,HR,HR Manager,2022-09-11,Delhi,73,3,Active,Office,1390463
+EMP357,Tiffany Jones,Finance,Finance Manager,2025-06-07,Pune,75,11,Resigned,Office,1400998
+EMP358,Leslie Nichols,HR,HR Manager,2023-09-25,Hyderabad,78,4,On Leave,Hybrid,958559
+EMP359,Renee Wood,HR,Recruiter,2021-08-30,Hyderabad,100,14,On Leave,Office,540247
+EMP360,Kelly Duncan,Sales,Sales Executive,2025-10-07,Hyderabad,93,2,On Leave,Office,335479
+EMP361,Karen Morrow,Finance,Accountant,2024-11-19,Mumbai,80,10,On Leave,Remote,1216029
+EMP362,Emily Calderon,Finance,Financial Analyst,2019-08-30,Mumbai,88,6,On Leave,Hybrid,1063948
+EMP363,Brianna Pearson,Operations,Operations Executive,2019-04-15,Bangalore,90,1,On Leave,Office,330622
+EMP364,Ashley Davis,HR,Recruiter,2021-03-15,Hyderabad,90,5,Resigned,Office,1012053
+EMP365,Mark Jones,IT,System Admin,2021-03-29,Pune,96,15,Resigned,Hybrid,1057402
+EMP366,Nicole Brown,HR,HR Executive,2022-01-23,Delhi,80,10,On Leave,Remote,392745
+EMP367,Geoffrey Ross,Operations,Operations Manager,2021-08-14,Bangalore,69,8,Active,Hybrid,899895
+EMP368,Alicia Porter,IT,Data Analyst,2021-09-10,Bangalore,67,10,Active,Office,842283
+EMP369,James Phillips,Marketing,Content Strategist,2023-10-10,Delhi,91,3,On Leave,Remote,819142
+EMP370,Sean Harding,Sales,Sales Manager,2023-06-04,Pune,67,7,Active,Hybrid,1366450
+EMP371,Adam Mclean,Finance,Financial Analyst,2018-07-11,Bangalore,78,6,Resigned,Hybrid,868972
+EMP372,Benjamin Palmer Jr.,Operations,Operations Executive,2022-05-17,Pune,97,2,Resigned,Remote,394831
+EMP373,David Guerrero,Marketing,Marketing Executive,2025-01-17,Chennai,83,6,On Leave,Remote,1507515
+EMP374,Ryan Baker,HR,HR Executive,2022-06-29,Delhi,99,2,On Leave,Remote,1024329
+EMP375,Tina Perez,Sales,Sales Executive,2019-07-29,Chennai,64,14,Resigned,Office,658501
+EMP376,Stephanie Castro,Marketing,Content Strategist,2021-05-21,Mumbai,98,4,Resigned,Office,1568920
+EMP377,Christopher Warner,HR,HR Manager,2022-10-22,Bangalore,92,8,On Leave,Remote,1377343
+EMP378,Shirley Flores,Sales,Sales Executive,2020-04-02,Mumbai,89,4,Resigned,Hybrid,919036
+EMP379,Sandra Hendricks,HR,HR Manager,2021-02-06,Hyderabad,95,8,Active,Remote,1286767
+EMP380,Kimberly Fields,Marketing,Marketing Executive,2019-06-26,Mumbai,78,6,Active,Hybrid,671720
+EMP381,Patricia Morales,Sales,Sales Manager,2021-04-12,Mumbai,63,12,Resigned,Office,1500291
+EMP382,Patrick Curry,Operations,Operations Executive,2019-05-02,Chennai,78,12,On Leave,Office,925234
+EMP383,John Singh,Marketing,Marketing Executive,2025-07-29,Pune,74,14,Active,Hybrid,723993
+EMP384,Dennis Larsen,HR,HR Manager,2025-05-26,Hyderabad,82,15,Resigned,Office,378910
+EMP385,Thomas Porter,Operations,Operations Manager,2020-03-18,Bangalore,85,10,On Leave,Office,479344
+EMP386,Diana Powell,IT,Software Engineer,2022-09-18,Bangalore,72,10,On Leave,Hybrid,1342631
+EMP387,Kayla Gonzalez,IT,System Admin,2024-05-19,Delhi,73,7,On Leave,Office,334557
+EMP388,Thomas Savage,Marketing,Marketing Executive,2020-10-02,Bangalore,81,11,On Leave,Office,1381678
+EMP389,Laura Richards,Marketing,Content Strategist,2021-08-25,Delhi,95,3,Active,Remote,1747347
+EMP390,Katherine Wilson,Sales,Sales Manager,2020-09-13,Chennai,73,1,On Leave,Office,1686608
+EMP391,Jasmine Harris,Marketing,Marketing Executive,2023-05-25,Bangalore,87,13,Resigned,Office,1323656
+EMP392,John Garcia,IT,System Admin,2021-07-04,Hyderabad,96,1,On Leave,Office,1205858
+EMP393,James Baxter,Marketing,Content Strategist,2023-04-06,Mumbai,60,7,On Leave,Remote,898285
+EMP394,Alicia Hudson,Finance,Finance Manager,2021-04-19,Bangalore,70,15,Resigned,Office,823890
+EMP395,Sharon Nelson,Marketing,Content Strategist,2020-04-06,Mumbai,65,7,Resigned,Hybrid,452062
+EMP396,Patricia Hill,IT,Data Analyst,2021-05-19,Hyderabad,62,14,On Leave,Remote,584311
+EMP397,Brian Davis,Marketing,SEO Analyst,2018-10-29,Hyderabad,65,5,On Leave,Office,1528016
+EMP398,Timothy Brown,Sales,Sales Executive,2019-07-13,Delhi,92,4,On Leave,Office,569256
+EMP399,Victor Martinez,Operations,Operations Manager,2025-10-02,Delhi,89,7,Resigned,Remote,1402345
+EMP400,Christine Davis,HR,HR Manager,2024-12-24,Bangalore,92,4,On Leave,Hybrid,1133134
+EMP401,Gail Newman,Marketing,SEO Analyst,2019-04-03,Delhi,91,4,On Leave,Hybrid,1300271
+EMP402,Gabrielle Palmer,HR,HR Executive,2023-12-30,Bangalore,77,9,Resigned,Remote,553189
+EMP403,Brian Rodriguez,IT,System Admin,2018-08-10,Hyderabad,78,13,Active,Office,939154
+EMP404,Lauren Haley,Finance,Accountant,2023-05-25,Delhi,92,3,On Leave,Remote,1090324
+EMP405,Nicole Petty,Sales,Sales Executive,2023-08-07,Mumbai,95,9,Active,Office,425778
+EMP406,David Morse,IT,Software Engineer,2024-06-12,Delhi,83,11,On Leave,Remote,1150092
+EMP407,Tyler Berger,Sales,Business Development Associate,2021-11-30,Delhi,90,12,On Leave,Remote,820251
+EMP408,Andrew Sullivan,Sales,Sales Executive,2022-09-22,Pune,64,4,On Leave,Office,1693630
+EMP409,Samantha Valencia,Operations,Process Analyst,2024-06-02,Bangalore,86,6,Resigned,Hybrid,627743
+EMP410,Tony Wilkerson,Finance,Accountant,2023-01-26,Delhi,88,1,Active,Hybrid,1228551
+EMP411,Cindy Randall,Sales,Sales Manager,2019-07-12,Pune,86,11,Active,Remote,438522
+EMP412,Tonya Erickson,IT,Data Analyst,2023-10-11,Delhi,65,7,Active,Hybrid,1708645
+EMP413,Monica Jones,Operations,Operations Manager,2018-04-05,Mumbai,63,5,Resigned,Hybrid,1142637
+EMP414,Jamie Rios,Sales,Business Development Associate,2024-10-17,Hyderabad,80,13,Resigned,Remote,1644672
+EMP415,Alexander Garrett,Operations,Process Analyst,2018-03-17,Bangalore,84,10,Active,Hybrid,961860
+EMP416,Andrew Gentry,Finance,Accountant,2018-07-24,Hyderabad,80,2,On Leave,Hybrid,1629635
+EMP417,Kaitlyn Martin,Marketing,SEO Analyst,2019-03-23,Pune,72,5,Active,Remote,1681185
+EMP418,Chloe Jackson,Sales,Sales Manager,2020-01-28,Bangalore,61,11,Active,Remote,1751825
+EMP419,Gerald Thomas,IT,System Admin,2019-08-21,Pune,89,13,Resigned,Remote,1571924
+EMP420,Samantha Pacheco,IT,Data Analyst,2019-05-04,Pune,74,6,Resigned,Hybrid,429719
+EMP421,David Rivera,IT,Software Engineer,2024-10-16,Delhi,67,4,Resigned,Hybrid,1175091
+EMP422,Joseph Sparks,Operations,Operations Manager,2018-03-04,Delhi,62,13,On Leave,Remote,1760747
+EMP423,Patrick Orr,Marketing,Marketing Executive,2024-10-22,Mumbai,82,13,Resigned,Office,1457877
+EMP424,Christopher Lopez,Marketing,SEO Analyst,2025-07-23,Mumbai,96,6,Active,Office,737494
+EMP425,Beth Ortiz,Sales,Sales Manager,2021-11-05,Mumbai,77,14,Resigned,Hybrid,1150474
+EMP426,Mr. Robert Holmes,IT,Software Engineer,2020-09-06,Pune,67,6,On Leave,Hybrid,447003
+EMP427,Mr. Matthew Weaver,HR,HR Executive,2022-04-05,Pune,71,9,Resigned,Remote,1201614
+EMP428,Sara Reese,Operations,Operations Executive,2023-07-21,Mumbai,83,9,On Leave,Hybrid,1016708
+EMP429,Shaun Mason,Operations,Operations Executive,2023-04-08,Chennai,87,5,Active,Office,915945
+EMP430,Javier Hughes,Sales,Sales Executive,2022-01-18,Hyderabad,86,11,On Leave,Office,1110187
+EMP431,Mr. Kevin Kennedy,Sales,Business Development Associate,2024-01-09,Mumbai,61,12,Resigned,Office,933088
+EMP432,Sarah Lopez,Operations,Operations Manager,2018-06-10,Delhi,62,6,Resigned,Remote,1468571
+EMP433,Richard White,Marketing,Marketing Executive,2018-10-23,Chennai,80,15,Resigned,Remote,501207
+EMP434,Michael Peterson,Operations,Process Analyst,2023-10-28,Pune,90,3,Active,Remote,472143
+EMP435,Curtis Travis,Finance,Financial Analyst,2019-10-09,Chennai,93,4,On Leave,Remote,1407245
+EMP436,Daniel Green,HR,HR Manager,2024-09-25,Chennai,90,13,Active,Office,311014
+EMP437,Kayla Fritz MD,Finance,Financial Analyst,2023-07-19,Mumbai,68,14,On Leave,Hybrid,395258
+EMP438,Michelle Duarte,Sales,Business Development Associate,2022-11-24,Mumbai,89,9,Active,Hybrid,424872
+EMP439,Terry Smith,Finance,Accountant,2019-05-06,Bangalore,85,14,On Leave,Office,1513771
+EMP440,Brian Hayes,Marketing,SEO Analyst,2024-06-11,Delhi,60,12,On Leave,Hybrid,755298
+EMP441,Emily Collins,IT,System Admin,2025-06-07,Mumbai,61,2,Active,Office,1120012
+EMP442,David Norris,Sales,Sales Executive,2020-09-10,Bangalore,81,1,On Leave,Hybrid,525988
+EMP443,Norman Ortega,Marketing,Marketing Executive,2022-04-05,Chennai,61,7,On Leave,Remote,1493836
+EMP444,Elizabeth Thomas,Sales,Sales Manager,2021-11-30,Mumbai,99,14,Resigned,Hybrid,1736791
+EMP445,Christina Nguyen,Sales,Business Development Associate,2025-03-08,Hyderabad,89,2,Active,Hybrid,1370293
+EMP446,Scott Perez,Operations,Operations Manager,2022-12-21,Delhi,98,12,On Leave,Remote,1583202
+EMP447,Brooke Bradley,Operations,Process Analyst,2025-03-04,Hyderabad,70,12,On Leave,Remote,912256
+EMP448,Sandra Clark,IT,System Admin,2019-12-11,Chennai,74,6,On Leave,Remote,912098
+EMP449,Thomas David,IT,Data Analyst,2025-04-26,Delhi,85,7,Active,Hybrid,1392303
+EMP450,Cynthia Jordan,Marketing,SEO Analyst,2022-09-18,Delhi,81,4,Resigned,Remote,507579
+EMP451,David Powell,HR,Recruiter,2024-12-12,Bangalore,64,6,On Leave,Hybrid,649333
+EMP452,George Hampton,Operations,Operations Manager,2018-05-30,Pune,94,5,Active,Hybrid,1411982
+EMP453,Candice Hester,Marketing,Marketing Executive,2023-08-18,Mumbai,66,8,On Leave,Remote,1709364
+EMP454,Noah Bennett,Sales,Sales Executive,2019-01-25,Bangalore,83,12,Resigned,Remote,629805
+EMP455,Matthew Conrad,Marketing,SEO Analyst,2021-10-31,Delhi,97,13,Resigned,Remote,515161
+EMP456,Marc Rich,Sales,Sales Manager,2019-12-29,Pune,88,15,On Leave,Office,1213444
+EMP457,Katelyn Smith,Operations,Operations Manager,2025-04-19,Chennai,82,14,On Leave,Remote,402780
+EMP458,Kelly Murphy,IT,Software Engineer,2020-05-15,Chennai,89,10,Active,Office,1799075
+EMP459,Carol Mitchell,Finance,Finance Manager,2025-02-03,Hyderabad,91,9,On Leave,Office,615128
+EMP460,Heather Davis,Marketing,SEO Analyst,2018-09-06,Hyderabad,80,10,On Leave,Hybrid,750017
+EMP461,Austin Ramos,Finance,Financial Analyst,2025-07-22,Hyderabad,100,14,Active,Hybrid,788970
+EMP462,Michael Rodriguez,Operations,Operations Executive,2020-03-21,Mumbai,83,2,Resigned,Office,654186
+EMP463,Colin Edwards,Marketing,Content Strategist,2019-02-23,Pune,70,11,Active,Office,1759121
+EMP464,Heidi West,Sales,Sales Executive,2020-09-25,Chennai,82,13,Active,Remote,999156
+EMP465,James Bailey,Finance,Finance Manager,2020-04-19,Mumbai,82,4,Active,Remote,538446
+EMP466,Carlos King,Sales,Business Development Associate,2019-01-26,Delhi,62,5,Active,Hybrid,533021
+EMP467,Kristy Bowen,Marketing,Marketing Executive,2018-11-12,Delhi,90,5,Active,Hybrid,742287
+EMP468,John Ferguson,Marketing,Content Strategist,2018-08-14,Chennai,69,8,Resigned,Hybrid,1083196
+EMP469,Cynthia Garza,HR,HR Executive,2020-03-08,Pune,93,1,Active,Hybrid,650599
+EMP470,Tyler Garcia,Finance,Accountant,2019-02-06,Bangalore,95,7,Resigned,Office,360776
+EMP471,Connie Price,Sales,Business Development Associate,2022-12-29,Delhi,71,7,Resigned,Hybrid,957475
+EMP472,Tony Garcia,Operations,Process Analyst,2021-02-16,Chennai,74,8,Active,Remote,1064126
+EMP473,Adam Chen,Finance,Financial Analyst,2021-08-27,Hyderabad,70,3,Resigned,Office,399072
+EMP474,Melissa Kelly,Marketing,Content Strategist,2019-10-04,Hyderabad,83,15,Active,Hybrid,1115215
+EMP475,Adam Dean,Marketing,SEO Analyst,2021-04-25,Hyderabad,71,1,Active,Office,1628220
+EMP476,Brittany Miller,IT,Software Engineer,2020-07-27,Chennai,70,11,Active,Office,1747774
+EMP477,Casey Weber,Operations,Operations Manager,2020-03-13,Pune,93,10,On Leave,Remote,1310548
+EMP478,Kevin Colon,Finance,Finance Manager,2021-01-18,Delhi,80,11,On Leave,Remote,545188
+EMP479,Erik Jimenez,HR,HR Executive,2022-02-01,Pune,82,4,On Leave,Remote,1566278
+EMP480,Ryan Webster,Marketing,Marketing Executive,2024-03-27,Pune,67,2,On Leave,Hybrid,896660
+EMP481,Candace Lang,HR,HR Executive,2020-01-21,Bangalore,89,1,Active,Hybrid,717726
+EMP482,Monica Reyes,Finance,Finance Manager,2023-01-12,Hyderabad,65,8,Resigned,Office,794841
+EMP483,Vanessa Baker,Finance,Finance Manager,2019-12-13,Delhi,100,1,Resigned,Hybrid,719504
+EMP484,Crystal Johnson,Operations,Operations Executive,2022-04-03,Mumbai,65,3,Active,Office,1633153
+EMP485,Sarah Page,Sales,Business Development Associate,2024-06-23,Hyderabad,63,5,Active,Remote,1310711
+EMP486,Travis Holder,Sales,Business Development Associate,2020-05-25,Hyderabad,73,1,Resigned,Hybrid,661683
+EMP487,John Dixon,Sales,Business Development Associate,2021-02-10,Hyderabad,89,10,Active,Hybrid,1102330
+EMP488,Amy Contreras,HR,HR Manager,2025-12-30,Hyderabad,77,3,On Leave,Remote,1625952
+EMP489,Erica Buckley,Sales,Sales Manager,2022-07-12,Chennai,68,6,Active,Remote,542589
+EMP490,Anthony Weaver,Marketing,Content Strategist,2018-06-20,Bangalore,82,1,Active,Remote,620745
+EMP491,Christopher Wright,Finance,Finance Manager,2026-01-28,Hyderabad,88,7,Resigned,Remote,1283863
+EMP492,Carrie Cole,Operations,Operations Executive,2022-04-09,Mumbai,75,4,Active,Office,859738
+EMP493,Kevin Salazar,Finance,Accountant,2023-12-14,Pune,77,11,On Leave,Remote,1408181
+EMP494,Jason Long,HR,HR Manager,2019-01-08,Hyderabad,78,12,On Leave,Office,840704
+EMP495,Taylor Hill,Finance,Financial Analyst,2020-02-15,Mumbai,67,15,Active,Hybrid,959096
+EMP496,Thomas Jones,Operations,Operations Executive,2022-11-21,Chennai,90,10,Resigned,Office,937271
+EMP497,Jessica Chen,Marketing,Content Strategist,2018-08-02,Bangalore,95,10,Active,Remote,554261
+EMP498,Julia Andrade,HR,Recruiter,2023-08-28,Mumbai,78,4,Resigned,Remote,1478647
+EMP499,Leslie Lewis,Finance,Finance Manager,2025-06-25,Bangalore,65,9,Resigned,Remote,1457958
+EMP500,Julie Frazier,HR,HR Manager,2025-08-13,Chennai,76,1,Active,Hybrid,1659289
